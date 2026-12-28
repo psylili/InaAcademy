@@ -27,6 +27,9 @@
     @font-face { font-family: "Lora"; src: url("assets/fonts/lora-italic-var.woff2") format("woff2"), url("assets/fonts/lora-italic-var.woff") format("woff"); font-weight: 400 700; font-style: italic; font-display: swap; }
     @font-face { font-family: "Inter"; src: url("assets/fonts/inter-500.woff2") format("woff2"), url("assets/fonts/inter-500.woff") format("woff"); font-weight: 500; font-display: swap; }
     :root { --serif: "Lora", Georgia, serif; --mint: #e3efee; }
+    .site-header .header-inner { padding-top: 18px; padding-bottom: 18px; }
+    .site-header .header-inner img { height: 56px; }
+    @media (max-width: 960px) { .site-header .header-inner img { height: 48px; } }
     main.kompass { max-width: none; padding: 0; }
     .wrap { max-width: 1160px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
 
